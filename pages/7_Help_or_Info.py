@@ -49,7 +49,7 @@ with st.expander("Notes"):
                     """)
 
 # Resetting inactivity timer if a logged in user is using this page
-if st.session_state['logged_in']:
+if st.session_state.get('logged_in', False):
     reset_activity()
 
 # Footer
