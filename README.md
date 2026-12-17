@@ -1,6 +1,10 @@
 # CW2_CST1510_M01097795
 Project for CST1510 Coursework 2
 
+## Live Application
+
+[Open Multi-Domain Intelligence Platform](multi-domain-intelligence-platform-deploy-gebwakmfje5wasvpblpt.streamlit.app)
+
 ## Overview 
 The Multi-Domain Intelligence Platform is a secure Python application developed for CST1510 Coursework 2. It demonstrates the integration of cybersecurity, database management, artificial intelligence, and data analysis within a single application.
 
